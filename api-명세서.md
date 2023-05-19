@@ -1,7 +1,7 @@
 # API
 ## User
 - 회원가입
-  - **_POST_** api/user/signup
+  - **_POST_** ```api/user/signup```
 - 로그인 
   - **_POST_** api/user/login
 - 회원정보 조회
