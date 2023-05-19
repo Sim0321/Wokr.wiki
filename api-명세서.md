@@ -25,7 +25,7 @@
 
 ## KeyResult
 - 핵심결과 생성
-  - **_POST_** ```api/{objective_id}/keyresult````
+  - **_POST_** ```api/{objective_id}/keyresult```
 - 핵심결과 전체 조회
   - **_GET_** ```api/keyresult```
 - 핵심결과 상세 조회
