@@ -33,7 +33,7 @@
 - 핵심결과 수정
   - **_PATCH_** ```api/keyresult/{keyresult_id}```
 - 핵심결과 삭제
-  - **_DELETE_** ```api/keyresult/{keyresult_id}````
+  - **_DELETE_** ```api/keyresult/{keyresult_id}```
 
 ## ToDo
 - ToDo 생성
