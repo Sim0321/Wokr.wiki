@@ -117,8 +117,14 @@ const { data: getAllTodo, isLoading } = useQuery(['ALLTODO'], GetAllTodo, {
 - setTimeout을 이용해 해결, 지금이야 데이터가 적으니 지정시간을 몇초로 걸어놔도 상관없지만 나중에 데이터가 많아지면 최소한의 로딩시간을 어떻게 구하는지 의문이 들어서 검색해 본 결과 유저 피드백과 개발자 도구의 네트워크 탭을 이용해 최소한의 로딩시간을 구한다고 한다.
 - 또한 시간에 따라 스피너, 프로그레스바 등으로 보여준다고 한다.
 ---
-### 최종결과
+### 최종결과(리펙토링 전)
 ![WOKR-Chrome-2023-04-17-05-55-07](https://user-images.githubusercontent.com/105590167/232341744-0afd7837-69d1-498d-ab5b-d6a4064e3022.gif)
+
+### UX/UI 사용자 피드백
+- 많은 사용자의 피드백을 받아본 결과, ToDoPage의 UX/UI가 좋지 않다는 피드백을 많이 받아 수정.
+
+
+
 
 
 [참고](https://eunjinii.tistory.com/44)
