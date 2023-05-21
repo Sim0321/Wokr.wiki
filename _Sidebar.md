@@ -17,7 +17,6 @@
 - [[To-Do navi]]
 - [[Tutorial]]
 - [[CloudFront]]
-- [[recoil로 react-query 데이터 관리]]
 
 ## 리펙토링
 - [[ToDoPage]]
