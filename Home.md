@@ -3,7 +3,7 @@
 - 서비스 바로가기 [WORK 서비스 바로가기](https://wokr.kr/)
 
 ## 소개
-> - [서비스소개]()
+> - [서비스소개](https://github.com/Sim0321/Wokr/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4%EC%86%8C%EA%B0%9C)
 > - [주요기능]()
 
 ## 기획
