@@ -7,7 +7,7 @@
 > - [주요기능]()
 
 ## 기획
-> - [API 명세서]()
+> - [API 명세서](https://github.com/Sim0321/Wokr/wiki/api-%EB%AA%85%EC%84%B8%EC%84%9C)
 > - [컴포넌트 정보]()
 > - [컨벤션룰]()
 
