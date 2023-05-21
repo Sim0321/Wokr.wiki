@@ -1,3 +1,25 @@
-# WOKR FrontEnd
+# WOKR 워케이알 FrontEnd
 - 프로젝트 기간 : 2023.03.01 - 2023.04.08
-- [WORK 서비스 바로가기](https://wokr.kr/)
+- 서비스 바로가기 [WORK 서비스 바로가기](https://wokr.kr/)
+
+## 소개
+> - [서비스소개]()
+> - [만든사람들]()
+> - [주요기능]()
+
+## 기획
+> - [API 명세서]()
+> - [컴포넌트 정보]()
+> - [컨벤션룰]()
+
+## 트러블 슈팅
+> - [input 유효성 검사]()
+> - [value warning]()
+> - [To-Do navi]()
+> - [Tutorial]()
+> - [CloudFront]()
+> - [recoil로 react-query 데이터 관리]()
+
+## 기능
+> - [주간달력]()
+> - [캘린더]()
