@@ -1,3 +1,4 @@
+## 리펙토링 전
 ### react-query는 비동기로 데이터를 가져와 undefined 현상
 ![image](https://user-images.githubusercontent.com/105590167/232319847-4192743b-bc9f-4603-b60d-bd658e3d3fa7.png)
 ```js
@@ -120,6 +121,8 @@ const { data: getAllTodo, isLoading } = useQuery(['ALLTODO'], GetAllTodo, {
 ### 최종결과(리펙토링 전)
 ![WOKR-Chrome-2023-04-17-05-55-07](https://user-images.githubusercontent.com/105590167/232341744-0afd7837-69d1-498d-ab5b-d6a4064e3022.gif)
 
+---
+# 리펙토링 후
 ### UX/UI 사용자 피드백
 - 많은 사용자의 피드백을 받아본 결과, ToDoPage의 UX/UI가 좋지 않다는 피드백을 많이 받아 수정.
 
