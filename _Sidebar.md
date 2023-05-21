@@ -13,7 +13,7 @@
 - [[기술적 의사결정]]
 
 ## 트러블슈팅
-- [[input 유효성 검사]]
+- [[유효성 검사]]
 - [[value warning]]
 - [[To-Do navi]]
 - [[Tutorial]]
