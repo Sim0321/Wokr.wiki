@@ -13,7 +13,6 @@
 
 ## 트러블 슈팅
 > - [input 유효성 검사]()
-> - [value warning]()
 > - [To-Do navi]()
 > - [Tutorial]()
 > - [CloudFront]()
