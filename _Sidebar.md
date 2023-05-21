@@ -14,7 +14,6 @@
 
 ## 트러블슈팅
 - [[유효성 검사]]
-- [[value warning]]
 - [[To-Do navi]]
 - [[Tutorial]]
 - [[CloudFront]]
