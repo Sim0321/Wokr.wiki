@@ -20,9 +20,11 @@
 > - [Tutorial](https://github.com/Sim0321/Wokr/wiki/Tutorial)
 > - [CloudFront](https://github.com/Sim0321/Wokr/wiki/CloudFront)
 
-## 리펙토링
-> - [ToDoPage]()
-
 ## 기능
 > - [주간달력](https://github.com/Sim0321/Wokr/wiki/%EC%A3%BC%EA%B0%84%EB%8B%AC%EB%A0%A5)
 > - [캘린더](https://github.com/Sim0321/Wokr/wiki/%EC%BA%98%EB%A6%B0%EB%8D%94)
+
+## 리펙토링
+> - [DashBoard](https://github.com/Sim0321/Wokr/wiki/DashBoard)
+> - [ToDoPage](https://github.com/Sim0321/Wokr/wiki/ToDoPage)
+
