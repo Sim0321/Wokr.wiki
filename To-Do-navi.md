@@ -90,7 +90,7 @@ const TodoNavi = ({ todayFormat, getAllTodo }) => {
 ### 해결영상
 ![WOKR-Chrome-2023-04-16-23-49-05](https://user-images.githubusercontent.com/105590167/232321162-0776b5eb-3812-40f9-82af-fa032759a942.gif)
 
-### 또 다른 이슈
+### 깜빡임 이슈
 - 이렇게 데이터가 적을 경우엔 깜빡이는 것 같은 현상이 생긴다. UX적으로 별로라고 판단해 다른 방법으로 이슈 해결
 ```js
 const { data: getAllTodo, isLoading } = useQuery(['ALLTODO'], GetAllTodo, {
