@@ -1,6 +1,5 @@
 # WOKR 워케이알 FrontEnd
 - 프로젝트 기간 : 2023.03.01 - 2023.04.08
-<a href="https://wokr.shop/" target="_blank">서비스 바로가기<a/>
 ## 소개
 > - [서비스소개](https://github.com/Sim0321/Wokr/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4%EC%86%8C%EA%B0%9C)
 > - [주요기능](https://github.com/Sim0321/Wokr/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
